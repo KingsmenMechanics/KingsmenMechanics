@@ -1,7 +1,3 @@
-<p align="center"><img width="500" height="140" alt="image" src="https://github.com/user-attachments/assets/ebf149ef-37b3-42b1-8cdb-4cb16cefc5ed" />
-
-<img width="800" height="93" alt="image" src="https://github.com/user-attachments/assets/841ff8dc-3d89-42ce-bc18-8520c00d2f8c" />
-
 <img align="left" width="500" height="330" alt="image" src="https://github.com/user-attachments/assets/1202fff0-59a4-40fc-94ff-90748f1735f3" />
 
 <p align="center">𝗜𝗻 𝗿𝗲𝗹𝗮𝘁𝗶𝗼𝗻 𝘁𝗼 𝗺𝘆 𝗸𝗶𝗻 𝘁𝗼 𝘀𝗲𝗽𝗮𝗿𝗮𝘁𝗲 𝘁𝗵𝗶𝘀 𝗮𝗰𝗰𝗼𝘂𝗻𝘁 𝗳𝗿𝗼𝗺 𝗺𝘆 𝗺𝗮𝗶𝗻 𝗮𝗰𝗰𝗼𝘂𝗻𝘁 𝘆𝗼𝘂 𝗰𝗮𝗻 𝗰𝗮𝗹𝗹 𝗺𝗲 𝗔𝗿𝘁𝗵𝘂𝗿. 𝗢𝗿 𝗟𝗲𝘄𝗶𝘀, 𝗲𝗶𝘁𝗵𝗲𝗿 𝘄𝗼𝗿𝗸𝘀 𝗼𝗿 𝗲𝘃𝗲𝗻 𝗻𝗶𝗰𝗸𝗻𝗮𝗺𝗲𝘀.
