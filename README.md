@@ -8,8 +8,6 @@
  
 <p align="center">𝗜'𝗺 𝗮 𝗵𝘂𝗴𝗲 𝗺𝘂𝗹𝘁𝗶𝘀𝗵𝗶𝗽𝗽𝗲𝗿 𝘀𝗼 𝗯𝗲 𝗮𝘄𝗮𝗿𝗲 𝘁𝗵𝗮𝘁 𝗺𝘆 𝘀𝗵𝗶𝗽𝘀 𝘄𝗶𝗹𝗹 𝗯𝗲 𝗮𝗹𝗹 𝗼𝘃𝗲𝗿 𝘁𝗵𝗲 𝗽𝗹𝗮𝗰𝗲, 𝗜 𝘁𝘆𝗽𝗶𝗰𝗮𝗹𝗹𝘆 𝗵𝗮𝘃𝗲 𝗺𝗼𝗿𝗲 𝘁𝗵𝗮𝗻 𝗼𝗻𝗲 𝗳𝗼𝗿 𝗲𝗮𝗰𝗵 𝗰𝗵𝗮𝗿𝗮𝗰𝘁𝗲𝗿. [ 𝗘𝗫 : 𝗟𝗲𝘄𝘃𝗶𝘁𝗵𝘂𝗿 & 𝗥𝗲𝘁𝗵𝘂𝗿 ]
 
-| Left Box Title | Right Box Title |
-| :--- | :--- |
-| Text inside the left box. You can include **bold text**, links, or inline `code`. | Text inside the right box. Both boxes will automatically align side by side. |
-
-
+<div align="center">
+  txt &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; txt
+</div>
