@@ -1,3 +1,5 @@
+<img width="3450" height="755" alt="Untitled18_20261207110817" src="https://github.com/user-attachments/assets/0200145d-87a6-46e9-8867-8a085d0f9fb3" />
+
 <img align="left" width="500" height="330" alt="image" src="https://github.com/user-attachments/assets/1202fff0-59a4-40fc-94ff-90748f1735f3" />
 
 <p align="center">𝗜𝗻 𝗿𝗲𝗹𝗮𝘁𝗶𝗼𝗻 𝘁𝗼 𝗺𝘆 𝗸𝗶𝗻 𝘁𝗼 𝘀𝗲𝗽𝗮𝗿𝗮𝘁𝗲 𝘁𝗵𝗶𝘀 𝗮𝗰𝗰𝗼𝘂𝗻𝘁 𝗳𝗿𝗼𝗺 𝗺𝘆 𝗺𝗮𝗶𝗻 𝗮𝗰𝗰𝗼𝘂𝗻𝘁 𝘆𝗼𝘂 𝗰𝗮𝗻 𝗰𝗮𝗹𝗹 𝗺𝗲 𝗔𝗿𝘁𝗵𝘂𝗿. 𝗢𝗿 𝗟𝗲𝘄𝗶𝘀, 𝗲𝗶𝘁𝗵𝗲𝗿 𝘄𝗼𝗿𝗸𝘀 𝗼𝗿 𝗲𝘃𝗲𝗻 𝗻𝗶𝗰𝗸𝗻𝗮𝗺𝗲𝘀.
