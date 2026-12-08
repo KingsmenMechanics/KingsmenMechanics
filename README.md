@@ -14,5 +14,5 @@
 <img align="right"  width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/ab04e874-4f49-4432-a831-79a5d7a593f3" />
 
 <p align="center">𝗧𝗵𝗮𝗻𝗸𝘀 𝗳𝗼𝗿 𝗿𝗲𝗮𝗱𝗶𝗻𝗴 𝘁𝗵𝗶𝘀 𝗶𝗳 𝘆𝗼𝘂 𝗱𝗶𝗱! 𝗔𝗻𝗱 𝗼𝗻𝗰𝗲 𝗮𝗴𝗮𝗶𝗻 𝗳𝗲𝗲𝗹 𝗳𝗿𝗲𝗲 𝘁𝗼 𝗶𝗻𝘁𝗲𝗿𝗮𝗰𝘁 𝘄𝗶𝘁𝗵 𝗺𝗲 ( 𝗜 𝘄𝗮𝗻𝘁 𝗺𝗼𝗿𝗲 𝗳𝗿𝗶𝗲𝗻𝗱𝘀 𝗼𝗳 𝗺𝘂𝘁𝘂𝗮𝗹 𝗶𝗻𝘁𝗲𝗿𝗲𝘀𝘁. )
-<img width="400" height="125" alt="image" src="https://github.com/user-attachments/assets/6196e81d-8266-45c3-9aae-24efda34a42d" />
+<img width="400" height="145" alt="image" src="https://github.com/user-attachments/assets/6196e81d-8266-45c3-9aae-24efda34a42d" />
 
